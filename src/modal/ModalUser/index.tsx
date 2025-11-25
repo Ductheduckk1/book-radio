@@ -21,7 +21,7 @@ export default function ModalUser({ onClose, visible }: IModalSelectModeProps) {
   const [checked, setChecked] = useState<boolean>(false)
 
   return (
-    <ModalComponentUser onClose={onClose} visible={visible} height="43%">
+    <ModalComponentUser onClose={onClose} visible={visible} height="50%">
       <TouchableOpacity className="flex-row justify-between w-full mb-4" onPress={onClose}>
         <Text></Text>
         <IconClose />

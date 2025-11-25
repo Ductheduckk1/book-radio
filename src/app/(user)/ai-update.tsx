@@ -73,7 +73,7 @@ export default function AiUpdate() {
           <Text className="text-white font-semibold">Đăng ký ngay</Text>
         </TouchableOpacity>
       </View>
-      <CustomBottomSheet isVisible={isVisible} onClose={() => setIsVisible(false)} maxHeight="60%">
+      <CustomBottomSheet isVisible={isVisible} onClose={() => setIsVisible(false)} maxHeight="65%">
         <View className="px-4 pt-4">
           <View className="flex-row justify-between items-center">
             <Text className="text-lg text-[#212B36]">Quét QR để thanh toán</Text>

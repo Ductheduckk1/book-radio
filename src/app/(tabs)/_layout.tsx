@@ -17,8 +17,8 @@ const TabsLayout = () => {
           tabBarActiveTintColor: '#734DBE',
           tabBarInactiveTintColor: '#64748B',
           tabBarStyle: {
-            height: 100,
-            paddingTop: 20,
+            height: 80,
+            paddingTop: 10,
             paddingHorizontal: 24,
             backgroundColor: '#FFFFFF',
           },

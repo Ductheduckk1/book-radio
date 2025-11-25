@@ -31,7 +31,7 @@ const SignIn = () => {
   } = useForm<FormData>({
     resolver: yupResolver(schema),
     defaultValues: {
-      email: 'tuan209200@gmail.com',
+      email: '',
     },
   })
 
